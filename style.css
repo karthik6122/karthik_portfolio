@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #002B5B, #00509E);
+    text-align: center;
+    padding: 40px 20px;
+    color: white;
+}
+
+.profile-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 4px solid white;
+    object-fit: cover;
+}
+
+.role {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.contact a {
+    color: #ffdf6c;
+    text-decoration: none;
+}
+
+/* Sections */
+.section {
+    width: 80%;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+    color: #002B5B;
+    border-left: 6px solid #00509E;
+    padding-left: 10px;
+}
+
+/* Skills */
+.skills span {
+    display: inline-block;
+    background: #00509E;
+    color: white;
+    padding: 6px 12px;
+    margin: 5px;
+    border-radius: 20px;
+}
+
+/* Projects */
+.project {
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #002B5B;
+    color: white;
+    margin-top: 40px;
+}
